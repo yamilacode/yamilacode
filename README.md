@@ -4,7 +4,8 @@
 
 <p align="left">
   <a href="https://yamysystem.com.ar">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF00&vCenter=true&width=500&lines=Software+Developer...;AppSec+Analyst...;Junior+SOC+Analyst...;%3C%2FSECURITYCODE%3E" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&vCenter=true&width=500&lines=Software+Developer...;Python+%7C+C%23+%2F+.NET+%7C+JS...;Application+Security+(AppSec)...;%3C%2FSECURITYCODE%3E" alt="Typing SVG" />
+
   </a>
 </p>
 
