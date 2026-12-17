@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060818" />
+      <stop offset="50%" stop-color="#110b29" />
+      <stop offset="100%" stop-color="#080d21" />
+    </linearGradient>
+
+    
+    <radialGradient id="glowPurple" cx="75%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="20%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="codeFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect x="0" y="0" width="520" height="300" fill="url(#codeFade)" />
+    </mask>
+
+    
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 48px;
+      font-weight: 800;
+      fill: #ffffff;
+      letter-spacing: 1.5px;
+      animation: titleGlow 4s ease-in-out infinite;
+    }
+    .subtitle {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 300;
+      fill: #e2e8f0;
+      letter-spacing: 0.5px;
+    }
+    .badge-text {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .url {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #cbd5e1;
+      letter-spacing: 3px;
+    }
+    .code-line {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 12px;
+      fill: #38bdf8;
+    }
+    .code-scroll {
+      animation: scrollUp 14s linear infinite;
+    }
+    .scanline {
+      animation: scanMove 5s ease-in-out infinite;
+    }
+    .pulse-1 { animation: badgePulse 4s ease-in-out infinite 0s; }
+    .pulse-2 { animation: badgePulse 4s ease-in-out infinite 1s; }
+    .pulse-3 { animation: badgePulse 4s ease-in-out infinite 2s; }
+    .pulse-4 { animation: badgePulse 4s ease-in-out infinite 3s; }
+    .cursor { animation: blink 1s step-end infinite; }
+
+    @keyframes scrollUp {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-220px); }
+    }
+    @keyframes scanMove {
+      0% { transform: translateY(-10px); opacity: 0; }
+      15% { opacity: 0.7; }
+      85% { opacity: 0.7; }
+      100% { transform: translateY(310px); opacity: 0; }
+    }
+    @keyframes titleGlow {
+      0%, 100% { filter: drop-shadow(0 0 6px rgba(168, 85, 247, 0.35)); }
+      50% { filter: drop-shadow(0 0 14px rgba(34, 211, 238, 0.65)); }
+    }
+    @keyframes badgePulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.7)); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  
+  <rect width="1000" height="300" rx="12" fill="url(#bg)" />
+  <rect width="1000" height="300" rx="12" fill="url(#glowPurple)" />
+  <rect width="1000" height="300" rx="12" fill="url(#glowCyan)" />
+
+  
+  <g mask="url(#fadeMask)" opacity="0.32">
+    <g class="code-scroll">
+      <text x="28" y="30" class="code-line">// Full-Stack &amp; Secure Architecture</text>
+      <text x="28" y="52" class="code-line">public async Task&lt;IActionResult&gt; BuildApp()</text>
+      <text x="28" y="74" class="code-line">def deploy_service(env="production", secure=True):</text>
+      <text x="28" y="96" class="code-line">const stack = ['Python', 'C#/.NET', 'JavaScript'];</text>
+      <text x="28" y="118" class="code-line">await db.connect({ pool: 10, ssl: 'verify-full' });</text>
+      <text x="28" y="140" class="code-line">if (code.isClean &amp;&amp; tests.pass) shipFeature();</text>
+      <text x="28" y="162" class="code-line">const api = createRouter({ auth: 'JWT', cors: true });</text>
+      <text x="28" y="184" class="code-line">return jsonify({"status": "ready", "appsec": "OK"})</text>
+      <text x="28" y="206" class="code-line">git commit -m "feat: scalable backend &amp; UI"</text>
+      <text x="28" y="228" class="code-line">// YamySystem - Software Engineering</text>
+
+      
+      <text x="28" y="250" class="code-line">// Full-Stack &amp; Secure Architecture</text>
+      <text x="28" y="272" class="code-line">public async Task&lt;IActionResult&gt; BuildApp()</text>
+      <text x="28" y="294" class="code-line">def deploy_service(env="production", secure=True):</text>
+      <text x="28" y="316" class="code-line">const stack = ['Python', 'C#/.NET', 'JavaScript'];</text>
+      <text x="28" y="338" class="code-line">await db.connect({ pool: 10, ssl: 'verify-full' });</text>
+      <text x="28" y="360" class="code-line">if (code.isClean &amp;&amp; tests.pass) shipFeature();</text>
+      <text x="28" y="382" class="code-line">const api = createRouter({ auth: 'JWT', cors: true });</text>
+      <text x="28" y="404" class="code-line">return jsonify({"status": "ready", "appsec": "OK"})</text>
+      <text x="28" y="426" class="code-line">git commit -m "feat: scalable backend &amp; UI"</text>
+      <text x="28" y="448" class="code-line">// YamySystem - Software Engineering</text>
+    </g>
+  </g>
+
+  
+  <rect x="0" y="0" width="1000" height="2" fill="url(#scanGrad)" class="scanline" />
+
+  
+  <text x="945" y="102" text-anchor="end" class="title">SOFTWARE DEVELOPER</text>
+  <text x="945" y="146" text-anchor="end" class="subtitle">Full-Stack &amp; Application Security</text>
+
+  
+  <g class="pulse-1">
+    <rect x="445" y="176" width="100" height="34" rx="6" fill="#083344" fill-opacity="0.75" stroke="#22d3ee" stroke-width="1.5" />
+    <text x="495" y="198" text-anchor="middle" class="badge-text" fill="#67e8f9">Python</text>
+  </g>
+
+  <g class="pulse-2">
+    <rect x="560" y="176" width="115" height="34" rx="6" fill="#2e1065" fill-opacity="0.75" stroke="#8b5cf6" stroke-width="1.5" />
+    <text x="617.5" y="198" text-anchor="middle" class="badge-text" fill="#e9d5ff">C# / .NET</text>
+  </g>
+
+  <g class="pulse-3">
+    <rect x="690" y="176" width="125" height="34" rx="6" fill="#083344" fill-opacity="0.75" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="752.5" y="198" text-anchor="middle" class="badge-text" fill="#bae6fd">JavaScript</text>
+  </g>
+
+  <g class="pulse-4">
+    <rect x="830" y="176" width="115" height="34" rx="6" fill="#3b0764" fill-opacity="0.75" stroke="#c026d3" stroke-width="1.5" />
+    <text x="887.5" y="198" text-anchor="middle" class="badge-text" fill="#f5d0fe">AppSec</text>
+  </g>
+
+  
+  <text x="932" y="250" text-anchor="end" class="url">YAMYSYSTEM.COM.AR</text>
+  <rect x="937" y="236" width="8" height="16" fill="#22d3ee" class="cursor" />
+</svg>
