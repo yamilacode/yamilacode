@@ -1,4 +1,4 @@
-<img width="2064" height="512" alt="Gemini_Generated_Image_" src="https://github.com/user-attachments/assets/a76e243b-d018-4f9f-91d4-04f8ff3beee4" />
+<img src="./banner.svg" alt="Software Developer & AppSec - Yamila Peña" width="100%" />
 
 # 👋 Hola, soy Yamila
 
